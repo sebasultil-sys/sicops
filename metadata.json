@@ -1,0 +1,5 @@
+{
+  "name": "SICOPS - Sistema de Control de Obra Pública",
+  "description": "Sistema de control y seguimiento de obra pública (DG, Programa, Obra, Frente, Contrato, Partidas) con tablero de control operativo.",
+  "requestFramePermissions": []
+}
