@@ -6,12 +6,17 @@
 }
 
 @layer base {
+  html {
+    overflow-x: hidden;
+  }
+
   body {
     background-color: #F4F1ED;
     background-image: radial-gradient(#691C32 0.5px, transparent 0.5px);
     background-size: 24px 24px;
     background-attachment: fixed;
     color: #1e293b;
+    overflow-x: hidden;
   }
 }
 
@@ -21,6 +26,42 @@
 
 .input-technical {
   @apply w-full p-2.5 bg-white/50 border border-slate-200 rounded-lg focus:ring-2 focus:ring-[#691C32] focus:border-transparent outline-none transition-all font-medium text-slate-700 text-sm;
+}
+
+.sicops-map {
+  position: relative;
+  z-index: 1;
+}
+
+.sicops-map .leaflet-pane,
+.sicops-map .leaflet-top,
+.sicops-map .leaflet-bottom,
+.sicops-map .leaflet-control,
+.sicops-map .leaflet-container {
+  z-index: 1 !important;
+}
+
+.sicops-map .leaflet-tooltip,
+.sicops-map .leaflet-popup {
+  z-index: 2 !important;
+}
+
+@media (max-width: 640px) {
+  body {
+    background-size: 18px 18px;
+    background-attachment: scroll;
+  }
+
+  .data-label {
+    letter-spacing: 0.12em;
+    font-size: 9px;
+  }
+
+  .input-technical {
+    min-height: 44px;
+    font-size: 16px;
+    padding: 0.75rem;
+  }
 }
 
 @media print {

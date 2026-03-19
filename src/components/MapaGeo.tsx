@@ -26,6 +26,7 @@ export default function MapaGeo({ onChange }: Props) {
     <MapContainer
       center={[19.4326, -99.1332]}
       zoom={12}
+      className="sicops-map"
       style={{ height: "400px", width: "100%", borderRadius: "12px" }}
     >
       {/* 🔥 Tile más limpio */}
